@@ -1,0 +1,315 @@
+/* Vetor Inteligência Aplicada — folha de estilo institucional */
+
+:root,
+:root[data-theme="dark"] {
+  --bg: #090B0E;
+  --bg-soft: #0C0F13;
+  --surface: #11151B;
+  --surface-2: #151A21;
+  --line: rgba(255, 255, 255, 0.09);
+  --line-strong: rgba(255, 255, 255, 0.16);
+  --grid: rgba(255, 255, 255, 0.028);
+  --text: #F3F5F8;
+  --muted: #98A2B3;
+  --faint: #6B7686;
+  --accent: #3B82F6;
+  --accent-contrast: #FFFFFF;
+  --accent-soft: rgba(59, 130, 246, 0.12);
+  --live: #10B981;
+  --shadow: 0 1px 0 rgba(255, 255, 255, 0.03) inset, 0 24px 60px -40px rgba(0, 0, 0, 0.8);
+  color-scheme: dark;
+}
+
+:root[data-theme="light"] {
+  --bg: #F7F8FA;
+  --bg-soft: #F1F3F6;
+  --surface: #FFFFFF;
+  --surface-2: #F8F9FB;
+  --line: rgba(15, 23, 42, 0.10);
+  --line-strong: rgba(15, 23, 42, 0.20);
+  --grid: rgba(15, 23, 42, 0.035);
+  --text: #0F172A;
+  --muted: #475569;
+  --faint: #64748B;
+  --accent: #1D4ED8;
+  --accent-contrast: #FFFFFF;
+  --accent-soft: rgba(29, 78, 216, 0.08);
+  --live: #059669;
+  --shadow: 0 1px 2px rgba(15, 23, 42, 0.04), 0 20px 50px -40px rgba(15, 23, 42, 0.35);
+  color-scheme: light;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; scroll-padding-top: 84px; -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: "Inter", "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  font-feature-settings: "ss01", "cv11";
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+/* Textura de grade arquitetônica */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  background-image:
+    linear-gradient(to right, var(--grid) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--grid) 1px, transparent 1px);
+  background-size: 48px 48px;
+  mask-image: linear-gradient(to bottom, rgba(0,0,0,0.9), rgba(0,0,0,0.35) 60%, rgba(0,0,0,0.15));
+  -webkit-mask-image: linear-gradient(to bottom, rgba(0,0,0,0.9), rgba(0,0,0,0.35) 60%, rgba(0,0,0,0.15));
+}
+
+header, main, footer { position: relative; z-index: 1; }
+
+a { color: inherit; text-decoration: none; }
+a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+
+.mono, .idx { font-family: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace; }
+.idx { color: var(--accent); font-weight: 500; letter-spacing: 0.04em; }
+
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+.skip { position: absolute; left: 16px; top: -60px; background: var(--surface); border: 1px solid var(--line-strong); padding: 8px 14px; z-index: 100; border-radius: 6px; }
+.skip:focus { top: 12px; }
+
+.container { width: min(1200px, calc(100% - 48px)); margin: 0 auto; }
+
+/* ---------- Navegação ---------- */
+.nav {
+  position: sticky; top: 0; z-index: 50;
+  background: color-mix(in srgb, var(--bg) 82%, transparent);
+  backdrop-filter: saturate(140%) blur(14px);
+  -webkit-backdrop-filter: saturate(140%) blur(14px);
+  border-bottom: 1px solid var(--line);
+}
+.nav-inner { display: flex; align-items: center; justify-content: space-between; gap: 24px; height: 68px; }
+
+.brand { display: inline-flex; align-items: center; gap: 12px; }
+.brand-mark { width: 34px; height: 34px; flex: none; }
+.brand-mark.small { width: 24px; height: 24px; }
+.mark-frame { fill: var(--surface); stroke: var(--line-strong); }
+.mark-v { fill: none; stroke: var(--text); stroke-width: 2.8; stroke-linejoin: miter; }
+.mark-axis { stroke: var(--accent); stroke-width: 2.8; }
+.mark-dot { fill: var(--accent); }
+.brand-text { display: flex; flex-direction: column; line-height: 1.1; }
+.brand-word { font-weight: 700; letter-spacing: 0.18em; font-size: 15px; }
+.brand-sub { font-family: "IBM Plex Mono", monospace; font-size: 10px; letter-spacing: 0.08em; color: var(--muted); text-transform: uppercase; margin-top: 3px; }
+
+.nav-links { display: flex; gap: 28px; margin-left: auto; }
+.nav-links a { display: inline-flex; gap: 7px; align-items: baseline; font-size: 14px; color: var(--muted); transition: color 0.15s ease; }
+.nav-links a .idx { font-size: 11px; }
+.nav-links a:hover { color: var(--text); }
+
+.nav-actions { display: flex; align-items: center; gap: 10px; }
+
+.theme-toggle { white-space: nowrap;
+  display: inline-flex; align-items: center; gap: 8px;
+  height: 36px; padding: 0 12px;
+  border: 1px solid var(--line-strong); border-radius: 6px;
+  background: var(--surface); color: var(--text);
+  font: 500 12px/1 "IBM Plex Mono", monospace; letter-spacing: 0.04em;
+  cursor: pointer; transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+.theme-toggle:hover { border-color: var(--accent); }
+.icon { width: 15px; height: 15px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+.icon-moon { fill: currentColor; stroke: none; }
+:root[data-theme="dark"] .icon-moon { display: none; }
+:root[data-theme="light"] .icon-sun { display: none; }
+
+.menu-toggle { display: none; width: 36px; height: 36px; border: 1px solid var(--line-strong); border-radius: 6px; background: var(--surface); cursor: pointer; flex-direction: column; align-items: center; justify-content: center; gap: 5px; }
+.menu-toggle span { display: block; width: 16px; height: 1.5px; background: var(--text); }
+
+.mobile-menu { display: none; flex-direction: column; border-top: 1px solid var(--line); background: var(--bg); padding: 8px 24px 16px; }
+.mobile-menu a { display: flex; gap: 10px; padding: 12px 0; border-bottom: 1px solid var(--line); color: var(--text); font-size: 15px; }
+.mobile-menu a:last-child { border-bottom: 0; }
+
+/* ---------- Hero ---------- */
+.hero { border-bottom: 1px solid var(--line); }
+.hero-grid { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); gap: 64px; align-items: center; padding: 104px 0 96px; }
+
+.eyebrow {
+  display: inline-flex; align-items: center; gap: 10px; margin: 0 0 28px;
+  font: 500 12px/1 "IBM Plex Mono", monospace; letter-spacing: 0.16em; text-transform: uppercase; color: var(--muted);
+  padding: 8px 12px; border: 1px solid var(--line); border-radius: 999px; background: var(--surface);
+}
+.eyebrow .sep { color: var(--faint); }
+.status-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--live); box-shadow: 0 0 0 3px color-mix(in srgb, var(--live) 22%, transparent); }
+
+h1 { margin: 0; font-size: clamp(34px, 4.6vw, 60px); line-height: 1.06; letter-spacing: -0.03em; font-weight: 600; text-wrap: balance; }
+.lead { margin: 26px 0 0; max-width: 60ch; font-size: clamp(16px, 1.25vw, 18.5px); line-height: 1.65; color: var(--muted); }
+
+.cta-row { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 38px; }
+.btn { display: inline-flex; align-items: center; gap: 10px; height: 46px; padding: 0 20px; border-radius: 6px; font-size: 14.5px; font-weight: 500; border: 1px solid transparent; transition: transform 0.15s ease, background-color 0.15s ease, border-color 0.15s ease; }
+.btn-primary { background: var(--accent); color: var(--accent-contrast); }
+.btn-primary:hover { filter: brightness(1.08); }
+.btn-ghost { border-color: var(--line-strong); color: var(--text); background: var(--surface); }
+.btn-ghost:hover { border-color: var(--accent); }
+
+/* Registro técnico */
+.ledger { border: 1px solid var(--line); border-radius: 8px; background: var(--surface); box-shadow: var(--shadow); overflow: hidden; }
+.ledger-head { display: flex; justify-content: space-between; align-items: center; padding: 14px 20px; border-bottom: 1px solid var(--line); background: var(--surface-2); font-size: 11px; letter-spacing: 0.12em; color: var(--muted); }
+.ledger-id { color: var(--faint); }
+.ledger-list { margin: 0; }
+.ledger-row { display: grid; grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); gap: 16px; padding: 16px 20px; border-bottom: 1px solid var(--line); align-items: baseline; }
+.ledger-row dt { display: flex; gap: 10px; font-size: 14px; font-weight: 500; }
+.ledger-row dt .idx { font-size: 11px; padding-top: 2px; }
+.ledger-row dd { margin: 0; font-size: 13.5px; color: var(--muted); }
+.ledger-foot { display: grid; grid-template-columns: auto 1fr; gap: 8px 18px; padding: 16px 20px; font-size: 12px; color: var(--muted); background: var(--surface-2); }
+.ledger-foot .mono:first-child, .ledger-foot .mono:nth-child(3) { letter-spacing: 0.12em; font-size: 11px; color: var(--faint); }
+
+/* ---------- Seções ---------- */
+.section { padding: 104px 0; border-bottom: 1px solid var(--line); }
+.section-head { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); gap: 12px 48px; margin-bottom: 56px; }
+.section-index { grid-column: 1; grid-row: 1 / span 2; margin: 8px 0 0; font: 500 12.5px/1.4 "IBM Plex Mono", monospace; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); }
+.section-head h2 { grid-column: 2; margin: 0; font-size: clamp(26px, 3vw, 40px); line-height: 1.12; letter-spacing: -0.025em; font-weight: 600; text-wrap: balance; }
+.section-desc { grid-column: 2; margin: 6px 0 0; max-width: 64ch; color: var(--muted); font-size: 16.5px; }
+
+/* Cards em grade de fios */
+.cards { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border: 1px solid var(--line); border-radius: 8px; background: var(--surface); overflow: hidden; }
+.card { padding: 28px 26px 32px; border-right: 1px solid var(--line); display: flex; flex-direction: column; min-height: 280px; transition: background-color 0.2s ease; }
+.card:last-child { border-right: 0; }
+.card:hover { background: var(--surface-2); }
+.card-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 56px; }
+.card-top .idx { font-size: 12px; }
+.card-tag { font-size: 10px; letter-spacing: 0.12em; color: var(--faint); text-align: right; }
+.card h3 { margin: 0 0 12px; font-size: 19px; line-height: 1.3; letter-spacing: -0.012em; font-weight: 600; }
+.card p { margin: 0; color: var(--muted); font-size: 14.5px; line-height: 1.65; }
+
+/* Diagrama */
+.diagram { margin: 0; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); overflow: hidden; }
+.diagram-svg { display: block; width: 100%; height: auto; }
+.diagram figcaption { padding: 12px 20px; border-top: 1px solid var(--line); font-size: 11.5px; letter-spacing: 0.04em; color: var(--faint); background: var(--surface-2); }
+.d-dot { fill: var(--line-strong); opacity: 0.55; }
+.d-box { fill: var(--surface-2); stroke: var(--line-strong); stroke-width: 1; }
+.d-box-accent { stroke: var(--accent); fill: var(--accent-soft); }
+.d-box-human { stroke: var(--text); stroke-opacity: 0.45; }
+.d-idx { font: 500 11px "IBM Plex Mono", monospace; letter-spacing: 0.14em; fill: var(--faint); }
+.d-idx-accent { fill: var(--accent); }
+.d-title { font: 600 19px "Inter", "IBM Plex Sans", sans-serif; fill: var(--text); letter-spacing: -0.01em; }
+.d-sub { font: 500 15px "Inter", "IBM Plex Sans", sans-serif; fill: var(--text); }
+.d-rule { stroke: var(--line); }
+.d-item { font: 400 12.5px "IBM Plex Mono", monospace; fill: var(--muted); }
+.d-link { stroke: var(--muted); stroke-width: 1.2; }
+.d-arrow { fill: var(--muted); }
+.d-audit { fill: none; stroke: var(--accent); stroke-opacity: 0.55; stroke-width: 1; stroke-dasharray: 4 4; }
+.d-audit-label-bg { fill: var(--surface); stroke: var(--line); }
+.d-audit-label { font: 500 10.5px "IBM Plex Mono", monospace; letter-spacing: 0.14em; fill: var(--accent); }
+
+.diagram-mobile { display: none; }
+
+/* Princípios */
+.principles-wrap { margin-top: 88px; }
+.principles-label { margin: 0 0 24px; }
+.principles { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border-top: 1px solid var(--line-strong); }
+.principle { padding: 26px 26px 8px 0; border-right: 1px solid var(--line); margin-right: 26px; }
+.principle:last-child { border-right: 0; margin-right: 0; }
+.p-num { display: block; font-size: 12px; letter-spacing: 0.12em; color: var(--accent); margin-bottom: 18px; }
+.principle h3 { margin: 0 0 10px; font-size: 18px; line-height: 1.3; font-weight: 600; letter-spacing: -0.01em; }
+.principle p { margin: 0; color: var(--muted); font-size: 14.5px; line-height: 1.65; }
+
+/* Institucional */
+.inst-grid { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 64px; align-items: start; }
+.inst-head { display: block; margin-bottom: 0; }
+.inst-head h2 { margin-top: 18px; }
+.inst-head .section-desc { margin-top: 16px; }
+
+.contact-card { margin-top: 36px; display: flex; flex-direction: column; gap: 8px; padding: 22px 24px; border: 1px solid var(--line); border-left: 2px solid var(--accent); border-radius: 6px; background: var(--surface); }
+.contact-label { font-size: 11px; letter-spacing: 0.14em; color: var(--faint); }
+.contact-mail { font-size: 18px; font-weight: 500; color: var(--text); text-decoration: underline; text-decoration-color: var(--line-strong); text-underline-offset: 4px; word-break: break-all; }
+.contact-mail:hover { text-decoration-color: var(--accent); }
+.contact-loc { font-size: 14px; color: var(--muted); }
+
+.inst-table-wrap { border: 1px solid var(--line); border-radius: 8px; background: var(--surface); overflow: hidden; box-shadow: var(--shadow); }
+.inst-table { width: 100%; border-collapse: collapse; }
+.inst-table th, .inst-table td { text-align: left; vertical-align: top; padding: 17px 22px; border-bottom: 1px solid var(--line); }
+.inst-table tr:last-child th, .inst-table tr:last-child td { border-bottom: 0; }
+.inst-table th { width: 34%; font: 500 11.5px/1.6 "IBM Plex Mono", monospace; letter-spacing: 0.12em; text-transform: uppercase; color: var(--faint); background: var(--surface-2); border-right: 1px solid var(--line); }
+.inst-table td { font-size: 15px; color: var(--text); }
+.inst-table td.mono { font-size: 14px; letter-spacing: 0.03em; }
+.inst-table a { text-decoration: underline; text-decoration-color: var(--line-strong); text-underline-offset: 4px; }
+.inst-table a:hover { text-decoration-color: var(--accent); }
+
+/* Rodapé */
+.footer { padding: 32px 0; }
+.footer-inner { display: flex; justify-content: space-between; align-items: center; gap: 20px; flex-wrap: wrap; }
+.footer-brand { display: flex; align-items: center; gap: 12px; font-size: 13.5px; color: var(--muted); }
+.footer-top { font-size: 11px; letter-spacing: 0.12em; color: var(--faint); }
+.footer-top:hover { color: var(--text); }
+
+/* ---------- Responsivo ---------- */
+@media (max-width: 1080px) {
+  .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .card:nth-child(2) { border-right: 0; }
+  .card:nth-child(-n+2) { border-bottom: 1px solid var(--line); }
+  .card { min-height: 0; }
+  .card-top { margin-bottom: 36px; }
+  .principles { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .principle:nth-child(2) { border-right: 0; margin-right: 0; }
+  .principle:nth-child(-n+2) { border-bottom: 1px solid var(--line); padding-bottom: 26px; }
+}
+
+@media (max-width: 900px) {
+  .hero-grid { grid-template-columns: 1fr; gap: 48px; padding: 72px 0 64px; }
+  .section-head { grid-template-columns: 1fr; gap: 14px; margin-bottom: 40px; }
+  .section-index, .section-head h2, .section-desc { grid-column: 1; grid-row: auto; }
+  .inst-grid { grid-template-columns: 1fr; gap: 40px; }
+  .section { padding: 80px 0; }
+}
+
+@media (max-width: 760px) {
+  .nav-links { display: none; }
+  .menu-toggle { display: flex; }
+  .mobile-menu:not([hidden]) { display: flex; }
+  .container { width: calc(100% - 40px); }
+  .diagram-svg { display: none; }
+  .diagram-mobile { display: block; padding: 20px; }
+  .dm-step { position: relative; display: grid; grid-template-columns: 36px 1fr; gap: 14px; padding: 16px; border: 1px solid var(--line); border-radius: 6px; background: var(--surface-2); margin-bottom: 28px; }
+  .dm-step::after { content: ""; position: absolute; left: 33px; bottom: -29px; width: 1px; height: 28px; background: var(--line-strong); }
+  .dm-step .idx { font-size: 12px; padding-top: 3px; }
+  .dm-step strong { display: block; font-size: 16px; font-weight: 600; }
+  .dm-step span:not(.idx) { display: block; margin-top: 4px; font-size: 13px; color: var(--muted); }
+  .dm-accent { border-color: var(--accent); background: var(--accent-soft); }
+  .dm-audit { text-align: center; font-size: 10.5px; letter-spacing: 0.14em; color: var(--accent); border: 1px dashed color-mix(in srgb, var(--accent) 55%, transparent); border-radius: 6px; padding: 10px; }
+}
+
+@media (max-width: 600px) {
+  .cards { grid-template-columns: 1fr; }
+  .card { border-right: 0; border-bottom: 1px solid var(--line); padding: 24px 22px 26px; }
+  .card:last-child { border-bottom: 0; }
+  .card-top { margin-bottom: 24px; }
+  .principles { grid-template-columns: 1fr; }
+  .principle { border-right: 0; margin-right: 0; border-bottom: 1px solid var(--line); padding: 22px 0; }
+  .principle:last-child { border-bottom: 0; }
+  .inst-table th, .inst-table td { display: block; width: 100%; padding: 12px 18px; }
+  .inst-table th { border-right: 0; border-bottom: 0; padding-bottom: 4px; }
+  .inst-table td { padding-top: 0; }
+  .ledger-row { grid-template-columns: 1fr; gap: 4px; }
+  h1 { font-size: 34px; }
+  .btn { width: 100%; justify-content: center; }
+  .brand-sub { display: none; }
+}
+
+@media (max-width: 359px) {
+  .eyebrow { font-size: 10.5px; letter-spacing: 0.1em; padding: 8px 10px; gap: 8px; }
+}
+
+@media (max-width: 400px) {
+  .theme-toggle { padding: 0 9px; gap: 6px; font-size: 11px; }
+  .nav-inner { gap: 10px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  * { transition: none !important; }
+}

@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vetor Inteligência Aplicada — Inteligência aplicada para sistemas críticos</title>
+  <meta name="description" content="Vetor Inteligência Aplicada: agentes de IA auditáveis, interoperabilidade por padrões abertos e engenharia de dados de alta confiabilidade para o setor público e a saúde. Brasília, DF.">
+  <meta name="theme-color" content="#090B0E">
+  <meta name="color-scheme" content="dark light">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Vetor Inteligência Aplicada">
+  <meta property="og:description" content="Inteligência aplicada para sistemas críticos do setor público e da saúde.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem("vetor-theme");
+        if (t === "light" || t === "dark") document.documentElement.setAttribute("data-theme", t);
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip" href="#conteudo">Ir para o conteúdo</a>
+
+  <header class="nav" id="topo">
+    <div class="container nav-inner">
+      <a class="brand" href="#topo" aria-label="Vetor Inteligência Aplicada — início">
+        <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true" focusable="false">
+          <rect x="0.5" y="0.5" width="39" height="39" rx="6" class="mark-frame"/>
+          <path d="M9 11 L20 30 L31 11" class="mark-v"/>
+          <path d="M20 30 L20 19" class="mark-axis"/>
+          <circle cx="20" cy="17.5" r="2.3" class="mark-dot"/>
+        </svg>
+        <span class="brand-text">
+          <span class="brand-word">VETOR</span>
+          <span class="brand-sub">Inteligência Aplicada</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Navegação principal">
+        <a href="#atuacao"><span class="idx">01</span>Atuação</a>
+        <a href="#arquitetura"><span class="idx">02</span>Arquitetura</a>
+        <a href="#governanca"><span class="idx">03</span>Governança</a>
+        <a href="#institucional"><span class="idx">04</span>Institucional</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Alternar tema">
+          <svg class="icon icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+          <svg class="icon icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+          <span class="theme-label">Tema escuro</span>
+        </button>
+        <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Abrir menu">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <a href="#atuacao"><span class="idx">01</span>Atuação</a>
+      <a href="#arquitetura"><span class="idx">02</span>Arquitetura</a>
+      <a href="#governanca"><span class="idx">03</span>Governança</a>
+      <a href="#institucional"><span class="idx">04</span>Institucional</a>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <!-- HERO -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span>Brasília · DF<span class="sep">|</span>Inova Simples</p>
+          <h1 id="hero-title">Inteligência aplicada para sistemas críticos do setor público e da saúde.</h1>
+          <p class="lead">Desenvolvemos agentes de IA auditáveis, integrações baseadas em padrões abertos de interoperabilidade e engenharia de dados de alta confiabilidade — para que cada recomendação seja rastreável, explicável e submetida à decisão humana.</p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="#atuacao">Frentes de atuação <span aria-hidden="true">→</span></a>
+            <a class="btn btn-ghost" href="#institucional">Contato institucional</a>
+          </div>
+        </div>
+
+        <aside class="ledger" aria-label="Registro de capacidades técnicas">
+          <div class="ledger-head">
+            <span class="mono">CAPACIDADES · REGISTRO TÉCNICO</span>
+            <span class="mono ledger-id">VIA–001</span>
+          </div>
+          <dl class="ledger-list">
+            <div class="ledger-row"><dt><span class="idx">01</span>Agentes de IA</dt><dd>Citação de evidências e rastreabilidade</dd></div>
+            <div class="ledger-row"><dt><span class="idx">02</span>Interoperabilidade</dt><dd>HL7 FHIR · REST · modelagem semântica</dd></div>
+            <div class="ledger-row"><dt><span class="idx">03</span>Dados geoespaciais</dt><dd>Cruzamento territorial e monitoramento</dd></div>
+            <div class="ledger-row"><dt><span class="idx">04</span>Governança</dt><dd>Supervisão humana e conformidade LGPD</dd></div>
+          </dl>
+          <div class="ledger-foot">
+            <span class="mono">SEDE</span><span>Brasília, DF</span>
+            <span class="mono">CNPJ</span><span class="mono">70.889.043/0001-55</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 01 ATUAÇÃO -->
+    <section class="section" id="atuacao" aria-labelledby="atuacao-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-index"><span class="idx">01</span> · Frentes de Atuação</p>
+          <h2 id="atuacao-title">Onde aplicamos engenharia e inteligência.</h2>
+          <p class="section-desc">Quatro frentes complementares, desenhadas para ambientes em que confiabilidade, transparência e continuidade operacional são requisitos, não diferenciais.</p>
+        </div>
+
+        <div class="cards">
+          <article class="card">
+            <div class="card-top"><span class="idx">01.1</span><span class="card-tag mono">IA · AUDITORIA</span></div>
+            <h3>Agentes de IA Auditáveis</h3>
+            <p>Automação documental e suporte operacional com citação de evidências, rastreabilidade de decisão e fallback determinístico.</p>
+          </article>
+          <article class="card">
+            <div class="card-top"><span class="idx">01.2</span><span class="card-tag mono">DADOS · PADRÕES</span></div>
+            <h3>Engenharia de Dados &amp; Interoperabilidade</h3>
+            <p>Arquiteturas orientadas a padrões abertos (HL7 FHIR, APIs REST, modelagem semântica e integração com sistemas legados).</p>
+          </article>
+          <article class="card">
+            <div class="card-top"><span class="idx">01.3</span><span class="card-tag mono">TERRITÓRIO · MONITORAMENTO</span></div>
+            <h3>Inteligência Geoespacial &amp; Monitoramento</h3>
+            <p>Cruzamento territorial, análise ambiental e painéis operacionais de alta densidade para tomada de decisão.</p>
+          </article>
+          <article class="card">
+            <div class="card-top"><span class="idx">01.4</span><span class="card-tag mono">SETOR PÚBLICO · POLÍTICAS</span></div>
+            <h3>Sistemas para Políticas Públicas</h3>
+            <p>Plataformas escaláveis com foco em transparência, governança de dados e conformidade regulatória.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 ARQUITETURA -->
+    <section class="section" id="arquitetura" aria-labelledby="arquitetura-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-index"><span class="idx">02</span> · Arquitetura &amp; Princípios</p>
+          <h2 id="arquitetura-title">Uma pilha operacional orientada à decisão responsável.</h2>
+          <p class="section-desc">Do dado de origem à decisão final, cada etapa é documentada, verificável e reversível — com a pessoa responsável sempre no controle.</p>
+        </div>
+
+        <figure class="diagram">
+          <svg viewBox="0 0 1120 300" role="img" aria-labelledby="diag-title diag-desc" class="diagram-svg">
+            <title id="diag-title">Pilha operacional da Vetor Inteligência Aplicada</title>
+            <desc id="diag-desc">Fluxo em quatro camadas: Fontes e Dados, Camada Semântica e Interoperabilidade, Agentes Auditáveis e Decisão Humana, com trilha de auditoria registrando cada etapa.</desc>
+            <defs>
+              <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse">
+                <circle cx="1" cy="1" r="0.9" class="d-dot"/>
+              </pattern>
+              <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+                <path d="M0 0 L10 5 L0 10 z" class="d-arrow"/>
+              </marker>
+            </defs>
+            <rect x="0" y="0" width="1120" height="300" fill="url(#dots)"/>
+
+            <!-- Camada 1 -->
+            <g class="d-node">
+              <rect x="20" y="50" width="230" height="150" rx="4" class="d-box"/>
+              <text x="36" y="76" class="d-idx">CAMADA 01</text>
+              <text x="36" y="108" class="d-title">Fontes &amp; Dados</text>
+              <line x1="36" y1="122" x2="234" y2="122" class="d-rule"/>
+              <text x="36" y="144" class="d-item">· Bases públicas e setoriais</text>
+              <text x="36" y="164" class="d-item">· Sistemas legados</text>
+              <text x="36" y="184" class="d-item">· Dados geoespaciais</text>
+            </g>
+            <line x1="250" y1="125" x2="306" y2="125" class="d-link" marker-end="url(#arrow)"/>
+
+            <!-- Camada 2 -->
+            <g class="d-node">
+              <rect x="310" y="50" width="230" height="150" rx="4" class="d-box"/>
+              <text x="326" y="76" class="d-idx">CAMADA 02</text>
+              <text x="326" y="108" class="d-title">Camada Semântica</text>
+              <text x="326" y="126" class="d-sub">&amp; Interoperabilidade</text>
+              <line x1="326" y1="138" x2="524" y2="138" class="d-rule"/>
+              <text x="326" y="158" class="d-item">· HL7 FHIR · APIs REST</text>
+              <text x="326" y="178" class="d-item">· Terminologias e ontologias</text>
+            </g>
+            <line x1="540" y1="125" x2="596" y2="125" class="d-link" marker-end="url(#arrow)"/>
+
+            <!-- Camada 3 -->
+            <g class="d-node">
+              <rect x="600" y="50" width="230" height="150" rx="4" class="d-box d-box-accent"/>
+              <text x="616" y="76" class="d-idx d-idx-accent">CAMADA 03</text>
+              <text x="616" y="108" class="d-title">Agentes Auditáveis</text>
+              <line x1="616" y1="122" x2="814" y2="122" class="d-rule"/>
+              <text x="616" y="144" class="d-item">· Citação de evidências</text>
+              <text x="616" y="164" class="d-item">· Registro de decisão</text>
+              <text x="616" y="184" class="d-item">· Fallback determinístico</text>
+            </g>
+            <line x1="830" y1="125" x2="886" y2="125" class="d-link" marker-end="url(#arrow)"/>
+
+            <!-- Camada 4 -->
+            <g class="d-node">
+              <rect x="890" y="50" width="210" height="150" rx="4" class="d-box d-box-human"/>
+              <text x="906" y="76" class="d-idx">CAMADA 04</text>
+              <text x="906" y="108" class="d-title">Decisão Humana</text>
+              <line x1="906" y1="122" x2="1084" y2="122" class="d-rule"/>
+              <text x="906" y="144" class="d-item">· Revisão e validação</text>
+              <text x="906" y="164" class="d-item">· Responsabilidade</text>
+              <text x="906" y="184" class="d-item">  institucional</text>
+            </g>
+
+            <!-- Trilha de auditoria -->
+            <path d="M135 200 L135 246 L985 246 L985 200" class="d-audit"/>
+            <line x1="425" y1="200" x2="425" y2="246" class="d-audit"/>
+            <line x1="715" y1="200" x2="715" y2="246" class="d-audit"/>
+            <rect x="455" y="234" width="210" height="24" rx="3" class="d-audit-label-bg"/>
+            <text x="560" y="250" text-anchor="middle" class="d-audit-label">TRILHA DE AUDITORIA · LOGS</text>
+          </svg>
+          <div class="diagram-mobile" aria-hidden="true">
+            <div class="dm-step"><span class="idx">01</span><div><strong>Fontes &amp; Dados</strong><span>Bases públicas, sistemas legados, dados geoespaciais</span></div></div>
+            <div class="dm-step"><span class="idx">02</span><div><strong>Camada Semântica &amp; Interoperabilidade</strong><span>HL7 FHIR · APIs REST · terminologias e ontologias</span></div></div>
+            <div class="dm-step dm-accent"><span class="idx">03</span><div><strong>Agentes Auditáveis</strong><span>Citação de evidências, registro de decisão, fallback determinístico</span></div></div>
+            <div class="dm-step"><span class="idx">04</span><div><strong>Decisão Humana</strong><span>Revisão, validação e responsabilidade institucional</span></div></div>
+            <div class="dm-audit mono">TRILHA DE AUDITORIA · LOGS</div>
+          </div>
+          <figcaption class="mono">FIG. 01 — Fluxo operacional: da origem dos dados à decisão humana, com registro integral de auditoria.</figcaption>
+        </figure>
+
+        <!-- 03 GOVERNANÇA -->
+        <div class="principles-wrap" id="governanca">
+          <p class="section-index principles-label"><span class="idx">03</span> · Governança — Princípios de projeto</p>
+          <ol class="principles">
+            <li class="principle">
+              <span class="p-num mono">P.01</span>
+              <h3>Auditabilidade nativa</h3>
+              <p>Toda saída relevante preserva a origem dos dados, as regras aplicadas e o histórico de decisões, permitindo revisão independente.</p>
+            </li>
+            <li class="principle">
+              <span class="p-num mono">P.02</span>
+              <h3>Supervisão humana obrigatória</h3>
+              <p>A inteligência artificial apoia e organiza; a decisão final em processos críticos permanece com profissionais responsáveis.</p>
+            </li>
+            <li class="principle">
+              <span class="p-num mono">P.03</span>
+              <h3>Padrões abertos e portabilidade</h3>
+              <p>Interfaces e modelos baseados em especificações abertas reduzem dependência de fornecedor e facilitam a integração institucional.</p>
+            </li>
+            <li class="principle">
+              <span class="p-num mono">P.04</span>
+              <h3>Privacidade e LGPD desde a concepção</h3>
+              <p>Minimização de dados, controle de acesso e tratamento lícito são definidos na arquitetura, antes da implementação.</p>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 INSTITUCIONAL -->
+    <section class="section" id="institucional" aria-labelledby="institucional-title">
+      <div class="container inst-grid">
+        <div class="section-head inst-head">
+          <p class="section-index"><span class="idx">04</span> · Dados Institucionais &amp; Contato</p>
+          <h2 id="institucional-title">Informações institucionais.</h2>
+          <p class="section-desc">Empresa Simples de Inovação constituída nos termos da Lei Complementar nº 167/2019, com sede em Brasília, Distrito Federal.</p>
+          <div class="contact-card">
+            <span class="mono contact-label">CONTATO INSTITUCIONAL</span>
+            <a class="contact-mail" href="mailto:willianpbotelho@gmail.com">willianpbotelho@gmail.com</a>
+            <span class="contact-loc">Brasília, DF — Brasil</span>
+          </div>
+        </div>
+
+        <div class="inst-table-wrap">
+          <table class="inst-table">
+            <caption class="sr-only">Dados cadastrais da Vetor Inteligência Aplicada</caption>
+            <tbody>
+              <tr><th scope="row">Razão social</th><td>VETOR INTELIGENCIA APLICADA INOVA SIMPLES (I.S.)</td></tr>
+              <tr><th scope="row">Nome fantasia</th><td>Vetor Inteligência Aplicada</td></tr>
+              <tr><th scope="row">CNPJ</th><td class="mono">70.889.043/0001-55</td></tr>
+              <tr><th scope="row">Natureza</th><td>Empresa Simples de Inovação (Inova Simples — LC nº 167/2019)</td></tr>
+              <tr><th scope="row">Sede</th><td>Brasília, DF — Brasil</td></tr>
+              <tr><th scope="row">Atividade principal</th><td><span class="mono">CNAE 62.02-3-00</span> — Desenvolvimento e licenciamento de programas de computador customizáveis</td></tr>
+              <tr><th scope="row">Contato</th><td><a href="mailto:willianpbotelho@gmail.com">willianpbotelho@gmail.com</a></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <svg class="brand-mark small" viewBox="0 0 40 40" aria-hidden="true" focusable="false">
+          <rect x="0.5" y="0.5" width="39" height="39" rx="6" class="mark-frame"/>
+          <path d="M9 11 L20 30 L31 11" class="mark-v"/>
+          <path d="M20 30 L20 19" class="mark-axis"/>
+          <circle cx="20" cy="17.5" r="2.3" class="mark-dot"/>
+        </svg>
+        <span>© 2026 Vetor Inteligência Aplicada Inova Simples (I.S.) · Brasília, DF</span>
+      </div>
+      <a class="footer-top mono" href="#topo">VOLTAR AO TOPO ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
