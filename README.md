@@ -6,7 +6,7 @@ Site institucional da **Vetor Inteligência Aplicada** (VETOR INTELIGENCIA APLIC
 
 ## Sobre a empresa
 
-A Vetor Inteligência Aplicada desenvolve soluções de IA aplicada, engenharia de dados e sistemas auditáveis para sistemas críticos do setor público e da saúde. As frentes de atuação são:
+A Vetor Inteligência Aplicada desenvolve soluções de IA aplicada, engenharia de dados e sistemas auditáveis para sistemas críticos dos setores público e privado. As frentes de atuação são:
 
 - **Agentes de IA auditáveis** — automação documental e suporte operacional com citação de evidências, rastreabilidade de decisão e fallback determinístico.
 - **Engenharia de dados e interoperabilidade** — arquiteturas orientadas a padrões abertos (HL7 FHIR, APIs REST, modelagem semântica e integração com sistemas legados).
