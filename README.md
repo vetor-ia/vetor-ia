@@ -9,7 +9,7 @@ Site institucional da **Vetor Inteligência Aplicada** (VETOR INTELIGENCIA APLIC
 A Vetor Inteligência Aplicada desenvolve soluções de IA aplicada, engenharia de dados e sistemas auditáveis para sistemas críticos dos setores público e privado. As frentes de atuação são:
 
 - **Agentes de IA auditáveis** — automação documental e suporte operacional com citação de evidências, rastreabilidade de decisão e fallback determinístico.
-- **Engenharia de dados e interoperabilidade** — arquiteturas orientadas a padrões abertos (HL7 FHIR, APIs REST, modelagem semântica e integração com sistemas legados).
+- **Engenharia de dados e interoperabilidade** — arquiteturas orientadas a padrões abertos (OpenAPI, APIs REST, modelagem semântica e integração com sistemas legados).
 - **Inteligência geoespacial e monitoramento** — cruzamento territorial, análise ambiental e painéis operacionais para tomada de decisão.
 - **Sistemas para políticas públicas** — plataformas com foco em transparência, governança de dados e conformidade regulatória.
 
@@ -47,4 +47,4 @@ Depois, acesse http://localhost:8000.
 
 ## Contato
 
-willianpbotelho@gmail.com · Brasília, DF — Brasil
+georgiabrolio@icloud.com · Brasília, DF — Brasil
