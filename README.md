@@ -2,7 +2,7 @@
 
 Site institucional da **Vetor Inteligência Aplicada** (VETOR INTELIGENCIA APLICADA INOVA SIMPLES (I.S.), CNPJ 70.889.043/0001-55), com sede em Brasília/DF.
 
-**Site publicado:** https://vetor-ia.vercel.app
+**Site publicado:** https://vetoraplicada.com.br
 
 ## Sobre a empresa
 
@@ -47,4 +47,4 @@ Depois, acesse http://localhost:8000.
 
 ## Contato
 
-georgiabrolio@icloud.com · Brasília, DF — Brasil
+contato@vetoraplicada.com.br · Brasília, DF — Brasil
