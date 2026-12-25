@@ -1,7 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="10" fill="#090B0E"/>
-  <rect x="0.5" y="0.5" width="63" height="63" rx="9.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.14"/>
-  <path d="M15 17 L32 47 L49 17" fill="none" stroke="#F3F5F8" stroke-width="4.2" stroke-linecap="square" stroke-linejoin="miter"/>
-  <path d="M32 47 L32 30" stroke="#3B82F6" stroke-width="4.2" stroke-linecap="square"/>
-  <circle cx="32" cy="27" r="3.4" fill="#3B82F6"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" aria-label="Vetor Inteligência Aplicada">
+  <rect width="1024" height="1024" rx="168" fill="#070B11"/>
+  <g fill="#E6EDF3">
+    <path d="M 502.93 263.76 A 235.92 235.92 0 0 0 334.21 655.09 L 515.87 366.00 L 500.09 366.00 L 331.91 629.99 A 222.04 222.04 0 0 1 503.43 277.63 Z"/>
+    <path d="M 688.93 655.09 A 235.92 235.92 0 0 0 520.21 263.76 L 519.71 277.63 A 222.04 222.04 0 0 1 691.23 629.99 L 523.05 366.00 L 507.27 366.00 Z"/>
+    <path d="M 502.93 735.28 A 235.92 235.92 0 0 1 345.33 666.92 L 355.11 657.07 A 222.04 222.04 0 0 0 503.43 721.41 Z"/>
+    <path d="M 677.81 666.92 A 235.92 235.92 0 0 1 520.21 735.28 L 519.71 721.41 A 222.04 222.04 0 0 0 668.03 657.07 Z"/>
+  </g>
+  <path d="M 511.50 344.00 L 531.00 376.00 L 511.50 408.00 L 492.00 376.00 Z" fill="#3DD6D0"/>
 </svg>

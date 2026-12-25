@@ -20,6 +20,11 @@
   color-scheme: dark;
 }
 
+:root,
+:root[data-theme="dark"] {
+  --mark-accent: #3DD6D0;
+}
+
 :root[data-theme="light"] {
   --bg: #F7F8FA;
   --bg-soft: #F1F3F6;
@@ -36,6 +41,7 @@
   --accent-soft: rgba(29, 78, 216, 0.08);
   --live: #059669;
   --shadow: 0 1px 2px rgba(15, 23, 42, 0.04), 0 20px 50px -40px rgba(15, 23, 42, 0.35);
+  --mark-accent: #0E7C7B;
   color-scheme: light;
 }
 
@@ -96,12 +102,10 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 .nav-inner { display: flex; align-items: center; justify-content: space-between; gap: 24px; height: 68px; }
 
 .brand { display: inline-flex; align-items: center; gap: 12px; }
-.brand-mark { width: 34px; height: 34px; flex: none; }
-.brand-mark.small { width: 24px; height: 24px; }
-.mark-frame { fill: var(--surface); stroke: var(--line-strong); }
-.mark-v { fill: none; stroke: var(--text); stroke-width: 2.8; stroke-linejoin: miter; }
-.mark-axis { stroke: var(--accent); stroke-width: 2.8; }
-.mark-dot { fill: var(--accent); }
+.brand-mark { width: 36px; height: 36px; flex: none; color: var(--text); overflow: visible; }
+.brand-mark.small { width: 26px; height: 26px; }
+.mark-ring { fill: currentColor; }
+.mark-apex { fill: var(--mark-accent); }
 .brand-text { display: flex; flex-direction: column; line-height: 1.1; }
 .brand-word { font-weight: 700; letter-spacing: 0.18em; font-size: 15px; }
 .brand-sub { font-family: "IBM Plex Mono", monospace; font-size: 10px; letter-spacing: 0.08em; color: var(--muted); text-transform: uppercase; margin-top: 3px; }
