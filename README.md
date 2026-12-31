@@ -17,12 +17,10 @@ Vetor Inteligência Aplicada · Site público · <a href="https://vetoraplicada.
 3. [Destaques](#3-destaques)
 4. [Arquitetura](#4-arquitetura)
 5. [Pilha tecnológica](#5-pilha-tecnológica)
-6. [Como rodar localmente](#6-como-rodar-localmente)
-7. [Estrutura do repositório](#7-estrutura-do-repositório)
-8. [Dados, fontes e licenças de terceiros](#8-dados-fontes-e-licenças-de-terceiros)
-9. [Segurança e privacidade](#9-segurança-e-privacidade)
-10. [Estado e próximos passos](#10-estado-e-próximos-passos)
-11. [Licença e contato](#11-licença-e-contato)
+6. [Dados, fontes e licenças de terceiros](#6-dados-fontes-e-licenças-de-terceiros)
+7. [Segurança e privacidade](#7-segurança-e-privacidade)
+8. [Estado e próximos passos](#8-estado-e-próximos-passos)
+9. [Licença e contato](#9-licença-e-contato)
 
 ---
 
@@ -69,17 +67,18 @@ Capturas do site publicado em [https://vetor-ia.vercel.app](https://vetor-ia.ver
 
 ![Seção de arquitetura no tema claro, com a pilha em quatro camadas e a trilha de auditoria](docs/assets/readme/arquitetura-claro.png)
 
-*Pilha operacional: fontes e dados, camada semântica, agentes auditáveis e decisão humana.*
+*Pilha operacional em quatro camadas: fontes e dados, camada semântica, agentes auditáveis e decisão humana.*
 
 ## 4. Arquitetura
 
-![Diagrama institucional em três camadas: fontes e dados; camada semântica e interoperabilidade; agentes auditáveis e decisão humana, com trilha de auditoria e princípios de governança](docs/assets/readme/arquitetura-site.png)
+![Diagrama institucional em quatro camadas: fontes e dados; camada semântica e interoperabilidade; agentes auditáveis; decisão humana, com trilha de auditoria registrando as quatro camadas e princípios de governança](docs/assets/readme/arquitetura-site.png)
 
-- **Fontes e dados.** Bases públicas, sistemas legados e dados geoespaciais.
-- **Camada semântica e interoperabilidade.** Padrões abertos, contratos de API, terminologias e modelagem semântica.
-- **Agentes auditáveis.** Citação de evidências, registro de decisão e retorno determinístico.
-- **Decisão humana.** Revisão, validação e responsabilidade institucional.
-- **Trilha de auditoria.** Registro das etapas, somente de acréscimo.
+- **Camada 1 — Fontes e dados.** Bases públicas e setoriais, sistemas legados e dados geoespaciais.
+- **Camada 2 — Camada semântica e interoperabilidade.** OpenAPI, APIs REST, terminologias e ontologias.
+- **Camada 3 — Agentes auditáveis.** Citação de evidências, registro de decisão e retorno determinístico.
+- **Camada 4 — Decisão humana.** Revisão, validação e responsabilidade institucional.
+
+A trilha de auditoria registra cada etapa das quatro camadas.
 
 O site em si é uma página estática: HTML, CSS e JavaScript, sem etapa de build.
 
@@ -91,42 +90,21 @@ O site em si é uma página estática: HTML, CSS e JavaScript, sem etapa de buil
 | Tipografia | Inter e IBM Plex Sans / IBM Plex Mono |
 | Publicação | Hospedagem estática na Vercel |
 
-## 6. Como rodar localmente
-
-Abra `index.html` no navegador ou sirva a pasta:
-
-```bash
-python3 -m http.server 8000
-```
-
-Depois, acesse [http://localhost:8000](http://localhost:8000).
-
-## 7. Estrutura do repositório
-
-| Caminho | Papel |
-|---|---|
-| `index.html` | Página institucional |
-| `styles.css` | Estilos e temas claro e escuro |
-| `script.js` | Alternância de tema e menu móvel |
-| `assets/` | Ícones e marca do site |
-| `vercel.json` | Publicação e cabeçalhos |
-| `docs/assets/readme/` | Cabeçalho, diagrama e capturas deste README |
-
-## 8. Dados, fontes e licenças de terceiros
+## 6. Dados, fontes e licenças de terceiros
 
 O site apresenta dados institucionais públicos da empresa. Não há base operacional nem dado pessoal de terceiros. As fontes tipográficas são carregadas de serviço externo de fontes.
 
-## 9. Segurança e privacidade
+## 7. Segurança e privacidade
 
 - A publicação define cabeçalhos de segurança em `vercel.json`.
 - O site não tem formulário de coleta nem área autenticada.
 - A preferência de tema fica apenas no navegador.
 
-## 10. Estado e próximos passos
+## 8. Estado e próximos passos
 
 O site está publicado em [https://vetoraplicada.com.br](https://vetoraplicada.com.br) e em [https://vetor-ia.vercel.app](https://vetor-ia.vercel.app).
 
-## 11. Licença e contato
+## 9. Licença e contato
 
 Conteúdo institucional da **Vetor Inteligência Aplicada**. Todos os direitos reservados.
 
